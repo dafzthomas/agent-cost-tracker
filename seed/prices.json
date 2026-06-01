@@ -1,0 +1,25 @@
+[
+  {
+    "provider": "openai",
+    "model": "gpt-5.5",
+    "inputPricePerMillion": 5,
+    "cachedInputPricePerMillion": 0.5,
+    "outputPricePerMillion": 30,
+    "currency": "USD"
+  },
+  {
+    "provider": "openai",
+    "model": "gpt-4.1-mini",
+    "inputPricePerMillion": 0.4,
+    "cachedInputPricePerMillion": 0.1,
+    "outputPricePerMillion": 1.6,
+    "currency": "USD"
+  },
+  {
+    "provider": "anthropic",
+    "model": "claude-sonnet",
+    "inputPricePerMillion": 3,
+    "outputPricePerMillion": 15,
+    "currency": "USD"
+  }
+]

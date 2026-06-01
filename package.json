@@ -1,0 +1,47 @@
+{
+  "name": "agent-cost-tracker",
+  "version": "0.1.0",
+  "description": "Local-first CLI and dashboard for tracking AI agent and model costs.",
+  "type": "module",
+  "bin": {
+    "act": "./dist/cli/index.js",
+    "agent-cost-tracker": "./dist/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "seed",
+    "examples",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.json",
+    "dev": "tsx src/cli/index.ts",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "cost",
+    "tokens",
+    "sqlite"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "commander": "^14.0.2",
+    "sql.js": "^1.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/sql.js": "^1.4.9",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  }
+}

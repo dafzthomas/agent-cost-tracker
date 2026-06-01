@@ -1,0 +1,3 @@
+{"timestamp":"2026-06-01T12:00:00Z","provider":"openai","model":"gpt-5.5","project":"agent-cost-tracker","agent":"codex","command":"review-pr","input_tokens":12000,"output_tokens":2800,"cached_input_tokens":4000,"metadata":{"session_id":"abc123"}}
+
+{"timestamp":"2026-06-01T13:30:00Z","provider":"anthropic","model":"claude-sonnet","project":"agent-cost-tracker","agent":"claude-code","command":"implement","input_tokens":9000,"output_tokens":1800,"metadata":{"session_id":"def456"}}

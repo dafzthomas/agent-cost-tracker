@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-06-01T12:00:00Z",
+  "provider": "openai",
+  "model": "gpt-5.5",
+  "project": "agent-cost-tracker",
+  "agent": "codex",
+  "command": "review-pr",
+  "input_tokens": 12000,
+  "cached_input_tokens": 4000,
+  "output_tokens": 2800,
+  "metadata": {
+    "session_id": "pretty-json"
+  }
+}

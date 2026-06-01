@@ -1,0 +1,3 @@
+{"timestamp":"2026-06-01T12:00:00Z","provider":"openai","model":"gpt-5.5","input_tokens":1000,"output_tokens":200}
+{bad json
+{"timestamp":"2026-06-01T12:00:00Z","provider":"openai","input_tokens":1000,"output_tokens":200}
